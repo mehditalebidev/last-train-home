@@ -1,0 +1,13 @@
+{
+  "name": "last-train-home",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "python3 -m http.server 4173 --directory public",
+    "test": "node --test test.mjs",
+    "deploy": "npx wrangler deploy"
+  },
+  "devDependencies": {
+    "playwright": "^1.58.0"
+  }
+}
