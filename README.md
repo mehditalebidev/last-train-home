@@ -28,3 +28,7 @@ npm run deploy
 Uses the existing Wrangler Cloudflare login to deploy `public/` as static assets on the `last-train-home` Worker. No server, database, API key, or build step is needed.
 
 City image: https://images.unsplash.com/photo-1444723121867-7a241cacace9 (served locally). Fonts: DM Sans and Playfair Display via Google Fonts, with system fallbacks. All stories are fictional and all ambience is generated in-browser.
+
+## License
+
+The code is MIT, see `LICENSE`. The city image comes from Unsplash under the Unsplash License.
